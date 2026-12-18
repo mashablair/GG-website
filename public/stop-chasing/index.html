@@ -39,10 +39,9 @@
   .guide h1 em { font-style: italic; }
   .guide .sub { color: var(--muted); font-size: 19px; margin: 0 0 22px; max-width: 520px; }
 
-  .guide .cover { position: relative; max-width: 220px; margin: 0 auto; }
-  @media (min-width: 820px) { .guide .cover { max-width: 300px; } }
-  .guide .cover img { display: block; width: 100%; height: auto; border-radius: 6px; box-shadow: 0 18px 40px rgba(94,32,43,.22), 0 2px 6px rgba(94,32,43,.12); transform: rotate(2deg); }
-  .guide .cover .tag { position: absolute; top: -12px; left: -12px; background: var(--burgundy); color: #fff; font: 600 13px var(--sans); letter-spacing: .08em; text-transform: uppercase; padding: 8px 14px; border-radius: 999px; transform: rotate(-6deg); z-index: 2; }
+  .guide .cover { display: block; width: min(100%, 300px); margin: 0 auto; }
+  .guide .cover img { display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: 0 18px 40px rgba(94,32,43,.18); }
+  .guide #get-pdf { scroll-margin-top: 100px; }
 
   .guide .pdf-card { background: var(--card); border: 2px solid var(--blush-deep); border-radius: 18px; padding: 22px 20px; max-width: 460px; }
   .guide .pdf-card .lead { font-weight: 600; margin: 0 0 4px; }
@@ -162,10 +161,12 @@
           <p class="small">I'll email it to you right away, along with my letters about starting over. Unsubscribe anytime. <a href="/privacy.html">Privacy</a></p>
         </div>
       </div>
-      <div class="cover">
-        <span class="tag">Free</span>
-        <img src="/stop-chasing/guide-cover.jpg" alt="Cover of the guide: Stop Chasing, Start Choosing" width="640" height="828">
-      </div>
+      <a class="cover" href="#get-pdf">
+        <picture>
+          <source media="(max-width: 819px)" srcset="/stop-chasing/chair.webp">
+          <img src="/stop-chasing/cafe.webp" alt="Get Masha Blair’s free guide, Stop Chasing, Start Choosing" width="896" height="1200">
+        </picture>
+      </a>
     </div>
   </section>
 
